@@ -1,4 +1,4 @@
-# Ygramul Deliverable Format
+# Ygramul SEO Deliverable Format
 
 A pure formatting skill for Claude. Renders SEO audit findings (produced elsewhere) in the Ygramul deliverable format — markdown by default, Excel workbook on request.
 
